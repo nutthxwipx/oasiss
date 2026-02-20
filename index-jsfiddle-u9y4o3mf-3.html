@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JSFiddle u9y4o3mf</title>
+
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Prompt', sans-serif;
+}
+
+.navbar {
+  background: #2e7d32;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  flex-wrap: wrap;
+}
+
+.menu button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  background: white;
+  color: #2e7d32;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.menu button:hover {
+  background: #c8e6c9;
+}
+
+.page {
+  display: none;
+  padding: 30px;
+  text-align: center;
+}
+
+.card {
+  margin: 20px auto;
+  max-width: 400px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.gallery img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+}
+
+footer {
+  background: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+  </style>
+
+  
+</head>
+<body>
+  <div class="navbar">
+  <div class="logo">Oasis Team</div>
+  <div class="menu">
+    <button onclick="showPage('home')">หน้าแรก</button>
+    <button onclick="showPage('activities')">กิจกรรม</button>
+    <button onclick="showPage('camp')">สถานที่ค่าย</button>
+    <button onclick="showPage('gallery')">แกลเลอรี่</button>
+    <button onclick="showPage('contact')">ติดต่อ</button>
+  </div>
+</div>
+
+<!-- หน้าแรก -->
+<section id="home" class="page">
+  <h1>ค่ายอนุรักษ์สิ่งแวดล้อม</h1>
+  <p>ร่วมกันสร้างโลกสีเขียว เพื่ออนาคตที่ยั่งยืน</p>
+  <button onclick="alert('ขอบคุณที่สนใจค่ายของเรา 🌱')">สนใจเข้าร่วม</button>
+</section>
+
+<!-- กิจกรรม -->
+<section id="activities" class="page">
+  <h2>กิจกรรมภายในค่าย</h2>
+  <div class="card">
+    <img src="https://i.ibb.co/84PTZRX0/S-133218313.jpg">
+    <h3>เดินป่า เล่นน้ำตก</h3>
+    <p>เดินขึ้นไปชมน้ำตกเอราวรรณ พร้อมกับเล่นน้ำตกในชั้นที่ 7</p>
+  </div>
+  <div class="card">
+    <img src="https://i.ibb.co/0pnB2Fbj/S-133218316.jpg">
+    <h3>เวิร์กชอปเขียนรูปสร้างบ้าน</h3>
+    <p>รวมกลุ่มกับเพื่อนวาดรูปบ้าน โดยใช้ปากกาที่พันเชือกไว้แล้วถือคนละเส้น</p>
+  </div>
+  <div class="card">
+    <img src="https://i.ibb.co/JjFPJC6V/S-133218311.jpg">
+    <h3>กิจกรรมบายสี</h3>
+    <p>ปิดกิจกรรมค่ายเอราวรรพร้อมให้คำแะนำการอนุรักษ์ป่า</p>
+  </div>
+  <div class="card">
+    <img src="https://i.ibb.co/Tx0SdJWj/65394.jpg">
+    <h3>กิจกรรมวาดภาพนก</h3>
+    <p>ฝึกการใช้กล้องส่องทางไกล และวาดนกเสมือนจริง</p>
+  </div>
+   <div class="card">
+    <img src="https://i.ibb.co/MxTLpxqB/65393.jpg">
+    <h3>กิจกรรมทำดินโป่ง</h3>
+    <p>ขุดดินให้เป็นรูจากนั้นเติมเกลือกับน้ำปลาคลุกเคล้ากับดินเพื่อให้สัตว์มากิน</p>
+  </div>
+</section>
+
+<!-- สถานที่ค่าย -->
+<section id="camp" class="page">
+  <h2>สถานที่จัดค่าย</h2>
+  <img src="https://paapaii.com/wp-content/uploads/2017/04/Erawan-waterfall-1.jpg">
+  <p>น้ำตกเอราวรรณ จ.กาญจนบุรี</p>
+</section>
+
+<!-- แกลเลอรี่ -->
+<section id="gallery" class="page">
+  <h2>แกลเลอรี่</h2>
+  <div class="gallery">
+    <img src="https://i.ibb.co/8g1nGqdQ/S-133218315.jpg">
+    <img src="https://i.ibb.co/20vzVrfJ/S-19628051.jpg">
+    <img src="https://i.ibb.co/gFPdWRrH/S-19628062.jpg">
+    <img src="https://i.ibb.co/1f1wBSBH/S-19628058.jpg">
+    <img src="https://i.ibb.co/Dg80JHqz/S-19628057.jpg">
+     <img src="https://i.ibb.co/hxNZMDSb/65391.jpg">
+    <img src="https://i.ibb.co/whrBRdCx/64412.jpg">
+    <img src="https://i.ibb.co/0y2t4fSr/S-133259278.jpg">
+    <img src="https://i.ibb.co/JwfVtZK1/S-133259277.jpg">
+  </div>
+</section>
+
+<!-- ติดต่อ -->
+<section id="contact" class="page">
+  <h2>สมัครเข้าร่วมค่าย</h2>
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="ชื่อ-นามสกุล" required>
+    <input type="email" placeholder="อีเมล" required>
+    <textarea placeholder="เหตุผลที่อยากเข้าร่วม"></textarea>
+    <button type="submit">ส่งข้อมูล</button>
+  </form>
+</section>
+
+<footer>
+  ผู้พัฒนาเว็บไซต์: Oasis Team
+</footer>
+
+
+  <script>
+    function showPage(pageId) {
+  let pages = document.querySelectorAll(".page");
+  pages.forEach(page => page.style.display = "none");
+  document.getElementById(pageId).style.display = "block";
+}
+
+function submitForm(event) {
+  event.preventDefault();
+  alert("ส่งข้อมูลเรียบร้อยแล้ว 🌿 แล้วพบกันในค่ายนะครับ/ค่ะ");
+}
+
+showPage("home"); // ให้หน้าแรกแสดงก่อน
+
+  </script>
+</body>
+</html>
